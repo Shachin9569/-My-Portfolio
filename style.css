@@ -1,0 +1,271 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #0F172A;
+    color: white;
+    padding: 20px;
+
+}
+nav{
+    display: flex;
+    gap: 30px;
+    
+
+}
+nav a{
+    
+    color: #60A5FA;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: lightblue;
+}
+.hero-content{
+    width: 50%;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.hero-img{
+    width: 40%;
+    text-align: center;
+
+}
+.child{
+    margin-left: 10px;
+}
+.hero-img img{
+    width: 250px;
+      height: 250px;
+      border-radius: 50%;
+}
+ button{
+    border-radius: 8%;
+    background-color: blue;
+    color: black;
+    margin-top: 50px;
+}
+#btn1{
+    padding: 2px 7px 2px 7px;
+    color: white;
+}
+#btn2{
+    padding: 2px 7px 2px 7px;
+}
+.about{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    
+
+}
+.about-content{
+    width: 40%;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 300px;
+
+}
+.about-content h2{
+    margin-bottom: 20px;
+}
+.about-img{
+    align-content: center;
+    margin-left: 180px;
+    margin-bottom: 20px;
+
+   width:40%
+}
+.about-img img{
+    width: 250px;
+    height: 250px;
+}
+.skill{
+    
+    display: flex;
+     margin-top: 50px;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+}
+.skill-img{
+    
+    text-align: center;
+    width: 220px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 0px 10px;
+}
+.skill-parent{
+    background-color: #e5ecf6;
+
+}
+.skill-img{
+    transition: 0.5s;
+}
+.skill-img:hover{
+    transform: scale(1.1);
+
+}
+.erp img{
+    width: 200px;
+    height: 200px;
+}
+.erp{
+    width: 20%;
+    box-shadow: 0px 0px 0px 2px;
+    border-radius: 10px;
+    padding: 8px 10px 8px 10px;
+    
+}
+.erp{
+    transition: 0.5s;
+}
+.erp:hover{transform: scale(1.05);}
+.erp .btn1 {
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.erp-btn{
+    background-color: white;
+    color: black;
+
+    padding: 2px 5px 2px 5px;
+}
+
+.simon{
+    width: 20%;
+    box-shadow: 0px 0px 0px 2px;
+    border-radius: 10px;
+    padding: 8px 10px 8px 10px;
+}
+.simon{
+    transition: 0.5s;
+}
+.simon:hover{transform: scale(1.05);}
+.simon img{
+    width: 200px;
+    height: 200px;
+}
+.simon .btn2{
+    display: flex;
+    justify-content: space-evenly;
+  
+      }
+      .erp-simon{    background-color: white;
+    color: black;
+     padding: 2px 5px 2px 5px;
+
+}
+.todo{
+    width: 20%;
+    box-shadow: 0px 0px 0px 2px;
+    border-radius: 10px;
+    padding: 8px 10px 8px 10px;
+
+}
+.todo{
+    transition: 0.5s;
+}
+.todo:hover{transform: scale(1.05);}
+.todo  img{
+    width: 200px;
+    height: 200px;
+}
+.todo .btn3{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.todo-btn{
+    background-color: white;
+    color: black;
+     padding: 2px 5px 2px 5px;
+}
+.project{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 120px;
+
+
+}
+
+.contact{
+    background-color: #e5ecf6;
+}
+.contact .contact-medium .one h2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   
+}
+.contact .contact-medium .one{
+     background-color: white;
+     width: 250px;
+     margin-left: 5px;
+     margin-bottom: 15px;
+
+}
+.contact .contact-medium .two h2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+}
+.contact .contact-medium .two{
+     background-color: white;
+     width: 220px;
+      margin-bottom: 15px;
+
+}
+.contact .contact-medium .three h2{
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+.contact .contact-medium .three{
+     background-color: white;
+     width: 350px;
+      margin-bottom: 15px;
+
+}
+.contact-medium{
+    display: flex;
+
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+footer{
+
+    
+    text-align: center;
+
+    background-color: black;
+    color: white;
+    
+    
+    margin-top: 20px;
+    height: 45px;
+}
+
+
+
+   
+
+
